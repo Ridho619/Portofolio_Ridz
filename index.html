@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Muhammad Ridho Firdaus</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- kode lain... -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script type="text/javascript">
+    (function () {
+      emailjs.init("PUBLIC_KEY_KAMU"); // Dapet dari emailjs.com setelah daftar
+    })();
+  </script>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="container">
+      <div class="logo">
+        <img src="Logo.png" alt="Logo" class="logo-img" />
+      </div>
+      <div class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul id="navMenu">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#projek">Projek</a></li>
+        <li><a href="#sertifikat">Sertifikat</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="beranda" class="hero">
+    <div class="hero-bg"></div>
+    <div class="particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="greeting">Halo, saya</p>
+        <h1>Muhammad Ridho Firdaus</h1>
+        <p class="role">
+          <span class="role-text" id="roleText"></span>
+        </p>
+        <p class="description">
+          Saya adalah seorang pelajar yang berfokus pada pengembangan keterampilan di
+          bidang Network Engineering dan IT Support. Saya memiliki ketertarikan dalam
+          instalasi, konfigurasi, pemeliharaan, serta troubleshooting jaringan komputer. Melalui
+          pembelajaran, praktik, dan berbagai proyek, saya terus meningkatkan kemampuan
+          teknis serta pemahaman terhadap infrastruktur jaringan. Saya merupakan pribadi
+          yang disiplin, cepat belajar, dan selalu antusias untuk mengembangkan kemampuan
+          agar dapat memberikan solusi yang efektif di bidang teknologi informasi.
+        </p>
+        <div class="hero-buttons">
+          <a href="#" class="cta-button" id="downloadCV">Download CV</a>
+          <a href="#projek" class="cta-button-outline">Lihat Karya</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="profile-img-wrapper">
+          <img src="Profil.png" alt="Profile" class="profile-img" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projek">
+    <h2 class="section-title">Projek Saya</h2>
+    <div class="projects-grid">
+       <!-- Projek Kartu -->
+      <div class="project-card fade-in">
+        <div class="project-image" style="cursor: pointer">
+          <div class="project-image" style="cursor: pointer">
+            <img src="Projek/IT Fest 2025.png" alt="E-Commerce" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Topologi IT Fest 2025</h3>
+          <p class="project-desc">
+            Topologi IT Fest 2025 di babak final menggunakan cisco packet tracer.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Cisco Packet Tracer</span>
+          </div>
+          <button class="project-view-btn" onclick="openProjectModal({
+          title: 'Topologi IT Fest 2025',
+          description: 'Topologi IT Fest 2025 di babak final menggunakan cisco packet tracer.',
+          images: [
+            'Projek/IT Fest 2025.png',
+          ],
+          tags: ['Cisco Packet Tracer']
+        })">
+            Lihat Detail
+          </button>
+        </div>
+      </div>
+      <!-- Projek Kartu -->
+      <div class="project-card fade-in">
+        <div class="project-image" style="cursor: pointer">
+          <div class="project-image" style="cursor: pointer">
+            <img src="Projek/LKS Internal 2025.png" alt="E-Commerce" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Topologi LKS Internal 2025</h3>
+          <p class="project-desc">
+            Topologi LKS Internal 2025 menggunakan cisco packet tracer.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Cisco Packet Tracer</span>
+          </div>
+          <button class="project-view-btn" onclick="openProjectModal({
+          title: 'Topologi LKS Internal 2025',
+          description: 'Topologi LKS Internal 2025 menggunakan cisco packet tracer.',
+          images: [
+            'Projek/LKS Internal 2025.png',
+          ],
+          tags: ['Cisco Packet Tracer']
+        })">
+            Lihat Detail
+          </button>
+        </div>
+      </div>
+      <!-- Projek Kartu -->
+      <div class="project-card fade-in">
+        <div class="project-image" style="cursor: pointer">
+          <div class="project-image" style="cursor: pointer">
+            <img src="Projek/Netcomp 4.0 2025.png" alt="E-Commerce" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Netcomp 4.0 2025</h3>
+          <p class="project-desc">
+            Topologi Netcomp 4.0 2025 di babak penyisihan menggunakan cisco packet tracer.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Cisco Packet Tracer</span>
+          </div>
+          <button class="project-view-btn" onclick="openProjectModal({
+          title: 'Netcomp 4.0 2025',
+          description: 'Topologi Netcomp 4.0 2025 di babak penyisihan menggunakan cisco packet tracer.',
+           images: [
+            'Projek/Netcomp 4.0 2025.png',
+          ],
+          tags: ['Cisco Packet Tracer']
+        })">
+            Lihat Detail
+          </button>
+        </div>
+      </div>
+      <!-- Projek Kartu -->
+      <div class="project-card fade-in">
+        <div class="project-image" style="cursor: pointer">
+          <div class="project-image" style="cursor: pointer">
+            <img src="Projek/Projek Satu-.png" alt="E-Commerce" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">WeLearn Projek</h3>
+          <p class="project-desc">
+            Aplikasi belajar lewat online yang menyediakan berbagai macam fitur menarik di dalamnya.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Figma</span>
+            <span class="tag">Canva</span>
+            <span class="tag">Pinterest</span>
+          </div>
+          <button class="project-view-btn" onclick="openProjectModal({
+          title: 'WeLearn Projek',
+          description: 'Aplikasi belajar lewat online yang menyediakan berbagai macam fitur menarik di dalamnya.',
+          images: [
+            'Projek/Projek Satu-.png',
+            'Projek/Projek Satu.png'
+          ],
+          tags: ['Figma', 'Canva', 'Pinterest']
+        })">
+            Lihat Detail
+          </button>
+        </div>
+      </div>
+      <!-- Projek Kartu -->
+      <div class="project-card fade-in">
+        <div class="project-image" style="cursor: pointer">
+          <div class="project-image" style="cursor: pointer">
+            <img src="Projek/Projek Dua.png" alt="E-Commerce" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Sead Projek</h3>
+          <p class="project-desc">
+            Website kampanye yang bertujuan untuk mengajak masyarakat mengurangi konsumsi daging setiap hari senin.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Figma</span>
+            <span class="tag">Canva</span>
+            <span class="tag">Pinterest</span>
+          </div>
+          <button class="project-view-btn" onclick="openProjectModal({
+          title: 'Sead Projek',
+          description: 'Website kampanye yang bertujuan untuk mengajak masyarakat mengurangi konsumsi daging setiap hari senin.',
+          images: [
+            'Projek/Projek Dua.png',
+            'Projek/Projek Dua-.png',
+            'Projek/Projek Dua--.png',
+            'Projek/Projek Dua---.png'
+          ],
+          tags: ['Figma', 'Canva', 'Pinterest']
+        })">
+            Lihat Detail
+          </button>
+        </div>
+      </div>
+      <!-- Projek Kartu -->
+      <div class="project-card fade-in">
+        <div class="project-image" style="cursor: pointer">
+          <div class="project-image" style="cursor: pointer">
+            <img src="Projek/Projek Tiga.png" alt="E-Commerce" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">EnviroLens AI Projek</h3>
+          <p class="project-desc">
+          Aplikasi scan sampah dan memantau titik sampah yang dapat membantu pemerintah dan masyarakat untuk mengurangi sampah di lingkungannya.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Figma</span>
+            <span class="tag">Canva</span>
+            <span class="tag">Pinterest</span>
+          </div>
+          <button class="project-view-btn" onclick="openProjectModal({
+          title: 'EnviroLens AI Projek',
+          description: 'Aplikasi scan sampah dan memantau titik sampah yang dapat membantu pemerintah dan masyarakat untuk mengurangi sampah di lingkungannya.',
+          images: [
+            'Projek/Projek Tiga.png',
+            'Projek/Projek Tiga-.png'
+          ],
+          tags: ['Figma', 'Canva', 'Pinterest']
+        })">
+            Lihat Detail
+          </button>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Certificates Section -->
+  <section id="sertifikat">
+    <h2 class="section-title">Sertifikat</h2>
+    <div class="cert-grid">
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('img', 'Sertifikat/Sertif 3 .png')">
+          <img src="Sertifikat/Sertif 3 .png" alt="sertifikat" style="width: 100%; height: 100%; object-fit: cover" />
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Peserta Lomba Web Design</h3>
+          <p class="cert-issuer">Invention Udayana</p>
+          <p class="cert-date">2 November 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('img', 'Sertifikat/Sertif 3 .png')">
+            Lihat Sertifikat
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('img', 'Sertifikat/Sertif 4 .png')">
+          <img src="Sertifikat/Sertif 4 .png" alt="sertifikat" style="width: 100%; height: 100%; object-fit: cover" />
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Pelatihan II Web Design</h3>
+          <p class="cert-issuer">Invention Udayana</p>
+          <p class="cert-date">28 September 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('img', 'Sertifikat/Sertif 4 .png')">
+            Lihat Sertifikat
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('img', 'Sertifikat/Sertif 17 .png')">
+          <img src="Sertifikat/Sertif 17 .png" alt="sertifikat" style="width: 100%; height: 100%; object-fit: cover" />
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">BINUS Online Webinar</h3>
+          <p class="cert-issuer">Binus University</p>
+          <p class="cert-date">23 Agustus 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('img', 'Sertifikat/Sertif 17 .png')">
+            Lihat Sertifikat
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('img', 'Sertifikat/Sertif 28 .png')">
+          <img src="Sertifikat/Sertif 28 .png" alt="sertifikat" style="width: 100%; height: 100%; object-fit: cover" />
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Peserta Lomba</h3>
+          <p class="cert-issuer">Wise Innovera</p>
+          <p class="cert-date">9 Februari 2026</p>
+          <button class="cert-view-btn" onclick="openLightbox('img', 'Sertifikat/Sertif 28 .png')">
+            Lihat Sertifikat
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('img', 'Sertifikat/Sertif 29 .png')">
+          <img src="Sertifikat/Sertif 29 .png" alt="sertifikat" style="width: 100%; height: 100%; object-fit: cover" />
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Peserta Seminar UI/UX</h3>
+          <p class="cert-issuer">Wise Innovera</p>
+          <p class="cert-date">9 Februari 2026</p>
+          <button class="cert-view-btn" onclick="openLightbox('img', 'Sertifikat/Sertif 29 .png')">
+            Lihat Sertifikat
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 1 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Webinar Clean State & Clean Cod</h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">23 Desember 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 1 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 2 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Pelatihan Berinovasi dengan AI</h3>
+          <p class="cert-issuer">Yayasan Plan Internasional</p>
+          <p class="cert-date">24 Desember 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 2 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 5 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Webinar Dasar-dasar Data Center</h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">29 November 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 5 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 6 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Webinar Basic BGP di Juniper</h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">27 November 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 6 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 7 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Peserta Lomba Networking IT FEST</h3>
+          <p class="cert-issuer">IDN Boarding School</p>
+          <p class="cert-date">8 November 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 7 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 8 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Kursus Belajar Dasar SQL</h3>
+          <p class="cert-issuer">Dicoding Indonesia</p>
+          <p class="cert-date">1 November 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 8 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 9 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Kursus Belajar Dasar Data Science</h3>
+          <p class="cert-issuer">Dicoding Indonesia</p>
+          <p class="cert-date">1 November 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 9 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 10 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Webinar Own Your Cloud Journey</h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">20 Oktober 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 10 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 11 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Peserta Hackathon</h3>
+          <p class="cert-issuer">SMK AI Innovation Challenge</p>
+          <p class="cert-date">22 Desember 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 11 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 12 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Kursus Online Belajar Linux dari Nol</h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">14 November 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 12 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 13 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Kursus Belajar Dasar AI</h3>
+          <p class="cert-issuer">Dicoding Indonesia</p>
+          <p class="cert-date">8 Oktober 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 13 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 14 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">
+            Webinar MikroTik ROS v7 : VPN Site-to-Sit
+          </h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">29 September 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 14 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 15 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">
+            Kursus Online Virtual Machine Fundamental
+          </h3>
+          <p class="cert-issuer">Aguna Course</p>
+          <p class="cert-date">6 September 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 15 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 16 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Kursus Online Cisco Dasar</h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">27 Mei 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 16 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 18 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Belajar Simulasi - PNETlab</h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">15 Mei 2026</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 18 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 19 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">AI Upskilling Program with RSA</h3>
+          <p class="cert-issuer">Remote Skills Academy</p>
+          <p class="cert-date">10 Juni 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 19 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 20 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Kursus Online Jaringan Komputer Dasar</h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">27 Mei 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 20 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 21 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Kursus Online Python Fundamental</h3>
+          <p class="cert-issuer">Aguna Course</p>
+          <p class="cert-date">16 April 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 21 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 22 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Kursus Online Network Fundamental</h3>
+          <p class="cert-issuer">Aguna Course</p>
+          <p class="cert-date">1 Februari 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 22 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 23 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Webinar Basic Mobile Pentesting</h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">27 Januari 2026</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 23 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 24 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Webinar Strategi Mencari Kerja Remote dengan Gemini AI</h3>
+          <p class="cert-issuer">Ioda Academy</p>
+          <p class="cert-date">26 Desember 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 24 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 25 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Webinar Mengenal Solusi dan Teknologi Hybrid (PON + Ethernet)</h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">30 Januari 2026</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 25 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 26 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Webinar Solusi Praktis Membangun Sistem Keamanan</h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">29 Januari 2026</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 26 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 27 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Mikrotik Dasar</h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">24 Februari 2026</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 27 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 30 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Cyber Security Dasar</h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">3 Juli 2026</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 30 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 31 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Pemrograman Dart Dasar</h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">6 Juli 2026</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 31 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 32 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">Course OOP</h3>
+          <p class="cert-issuer">ID-Networkers</p>
+          <p class="cert-date">7 Juli 2026</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 32 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="cert-card fade-in">
+        <div class="cert-image" style="cursor: pointer" onclick="openLightbox('pdf', 'Sertifikat/Sertif 33 .pdf')">
+          <div style="font-size: 4rem">📄</div>
+          <div style="font-size: 3rem; margin-top: 10px">PDF</div>
+        </div>
+        <div class="cert-content">
+          <h3 class="cert-title">LKS Internal ITNSA</h3>
+          <p class="cert-issuer">SIJA SMKN 26 JAKARTA</p>
+          <p class="cert-date">16 Desember 2025</p>
+          <button class="cert-view-btn" onclick="openLightbox('pdf', 'Sertifikat/Sertif 33 .pdf')">
+            Lihat PDF
+          </button>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="kontak">
+    <h2 class="section-title">Hubungi Saya</h2>
+    <div class="contact-content">
+      <form class="contact-form" action="https://formsubmit.co/dhorido130708@gmail.com" method="POST">
+
+        <form class="contact-form" id="contactForm">
+
+          <div class="form-group">
+            <label for="name">Nama</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Kirim Pesan</button>
+        </form>
+
+        <div class="social-links">
+          <a href="https://linkedin.com/in/username-kamu" target="_blank" class="social-link" title="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="https://github.com/username-kamu" target="_blank" class="social-link" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://instagram.com/ridhofrds_08" target="_blank" class="social-link" title="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/089508459286" target="_blank" class="social-link" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+        </div>
+    </div>
+  </section>
+
+  <!-- Project Modal -->
+  <div class="project-modal" id="projectModal" onclick="closeProjectModal(event)">
+    <div class="project-modal-content">
+      <span class="project-modal-close" onclick="closeProjectModal()">&times;</span>
+
+      <div class="project-modal-body">
+        <!-- Kiri: Carousel Image -->
+        <div class="project-modal-left">
+          <div class="project-carousel">
+            <button class="carousel-btn prev" onclick="changeSlide(-1)">
+              &#10094;
+            </button>
+            <div class="carousel-container" id="carouselContainer">
+              <!-- Images akan di-generate oleh JavaScript -->
+            </div>
+            <button class="carousel-btn next" onclick="changeSlide(1)">
+              &#10095;
+            </button>
+          </div>
+          <div class="carousel-dots" id="carouselDots"></div>
+
+          <!-- Zoom overlay -->
+          <div class="zoom-overlay" id="zoomOverlay" onclick="closeZoom()">
+            <img id="zoomedImage" src="" alt="Zoomed" />
+          </div>
+        </div>
+
+        <!-- Kanan: Detail Project -->
+        <div class="project-modal-right">
+          <h2 class="project-modal-title" id="projectModalTitle"></h2>
+          <p class="project-modal-desc" id="projectModalDesc"></p>
+          <div class="project-modal-tags" id="projectModalTags"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy;2025 Portfolio - Ridz Dibuat dengan hati dan kopi </p>
+  </footer>
+  <script src="script.js"></script>
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+    <div class="lightbox-content" id="lightboxContent"></div>
+  </div>
+</body>
+
+</html>
