@@ -124,7 +124,7 @@ document.getElementById("downloadCV").addEventListener("click", (e) => {
   // Langsung download tanpa buka tab baru
   const link = document.createElement("a");
   link.href = "Profil.png"; // Path ke foto CV kamu
-  link.download = "CV-Muhammad-Ridho-Firdaus.png"; // Nama file saat di-download
+  link.download = "CV_Muhammad Ridho Firdaus.pdf"; // Nama file saat di-download
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
